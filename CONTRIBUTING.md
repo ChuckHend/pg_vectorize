@@ -54,8 +54,16 @@ make setup
 
 #### 3.3. Compile and run `pg_vectorize`
 
+The extension `Makefile` selects PostgreSQL with `PG_VERSION` (currently `18`). Run the default version with:
+
 ```bash
 make run
+```
+
+For a different pgrx installation, pass the matching version to commands that use it:
+
+```bash
+make run PG_VERSION=17
 ```
 
 ### 4. Confirm successful build
@@ -171,8 +179,10 @@ This is a platform that allows, for example, the input of [different sentence-tr
 To check `pgrx` logs for debugging:
 
 ```bash
-cat ~/.pgrx/17.log
+cat ~/.pgrx/18.log
 ```
+
+Replace `18` with the `PG_VERSION` selected for your pgrx installation.
 
 # Releases
 
